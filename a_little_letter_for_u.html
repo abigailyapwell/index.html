@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A little letter for u ♡</title>
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(135deg,#fff7f8,#fdf0f3,#fff);
+    font-family:Georgia,serif; color:#4b3438; padding:24px;
+  }
+  .card{
+    width:min(680px,100%); background:rgba(255,255,255,.88);
+    border:1px solid #f1dce1; border-radius:28px; padding:42px 30px;
+    box-shadow:0 18px 60px rgba(100,50,60,.12); text-align:center;
+  }
+  .heart{font-size:42px; margin-bottom:8px}
+  h1{font-size:34px; margin:8px 0 12px; font-weight:normal}
+  .intro{font-style:italic; color:#8a686e; margin-bottom:28px}
+  button{
+    border:0; border-radius:999px; padding:14px 26px; background:#6f4b52;
+    color:white; font-family:inherit; font-size:16px; cursor:pointer;
+  }
+  .letter{display:none; text-align:left; line-height:1.75; font-size:17px}
+  .letter.show{display:block; animation:fade .8s ease}
+  .letter h2{text-align:center; font-weight:normal; margin-top:0}
+  .closing{text-align:center; margin-top:28px; font-style:italic}
+  @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="card">
+  <div id="cover">
+    <div class="heart">♡</div>
+    <h1>A little letter for u</h1>
+    <div class="intro">I have something to tell you...</div>
+    <button onclick="openLetter()">Open my letter ♡</button>
+  </div>
+
+  <div id="letter" class="letter">
+    <h2>To My Love ❤️</h2>
+
+    <p>I’m so happy we found our way back to each other. After all the tears, the pain, and everything we’ve been through, having you here again feels like something I never want to take for granted.</p>
+
+    <p>I know you’re still growing, still figuring life out, working hard, and chasing your dreams. Please don’t be afraid to fail. You don’t have to have everything figured out right now. I’ll be here, through every step, every fall, and every little progress.</p>
+
+    <p>Thank you for always trying to make me happy and give me peace. Thank you for holding me together when I feel like I can’t do this world anymore, for calming my mind and reminding me that I can keep going.</p>
+
+    <p>I hope you know that I’ll be there for you too. While you’re building your future, let me be the person who stays beside you. And please, stay beside me too.</p>
+
+    <p>Let’s keep holding hands, hugging, kissing, and choosing each other—just like we do now.</p>
+
+    <p>I need you. I love you. And I really hope we get to grow through every season of life together. ❤️</p>
+
+    <div class="closing">Always yours,<br><strong>Abi ♡</strong></div>
+  </div>
+</div>
+<script>
+function openLetter(){
+  document.getElementById('cover').style.display='none';
+  document.getElementById('letter').classList.add('show');
+}
+</script>
+</body>
+</html>
